@@ -44,3 +44,16 @@ function createFooter(name, year = new Date().getFullYear()){
         <p>Some Address</p>
     `
 }
+
+function render(selector, html){
+    const element = document.querySelector(selector);
+    if(element === null){
+        console.log("No " + selector + " Found On Page.");
+        return;
+    }
+    element.innerHTML = html;
+}
+
+function renderHead(html){
+    document.head.insertAdjacentHTML("afterbegin", html);
+}
