@@ -1,41 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <!--  Head Contains Css and JS. All Metadata Will Be Added With JS -->
         <link rel="stylesheet" href="./css/style.css">
         <script src="./js/components.js" defer></script>
         <script src="./js/main.js" defer></script>
     </head>
     <body data-page="products">
+        <!--  Head Will Contain Logo And Nav Bar. All Added Through JS -->
         <header id="site-header"></header>
 
+        <!--  Main Section For Our Content Also Main Contains A Background Img With Opacity -->
         <main id="homeBackground">
             <div id="mask">
+                <!-- Title -->
                 <section>
                     <h1>Rustic and Rooted | Catalog</h1>
                 </section>
+                <!-- Cards Displaying Each Product -->
                 <section class="displayFlex">
-                    <div class="catalogDiv">
-                        <figure>
-                            <img class="catalogImg" src="./img/bomberJacket.png" alt="Bomber Jacket">
-                            <figcaption>Bomber Jackets</figcaption>
-                        </figure>
-                    </div>
-                    <div class="catalogDiv">
-                        <figure>
-                            <img class="catalogImg" src="./img/denimJacket.png" alt="Denim Jacket">
-                            <figcaption>Denim Jackets</figcaption>
-                        </figure>
-                    </div>
-                    <div class="catalogDiv">
-                        <figure>
-                            <img class="catalogImg" src="./img/waxJacket.png" alt="Wax Jacket">
-                            <figcaption>Wax Jackets</figcaption>
-                        </figure>
-                    </div>
+                    <a href="./bomberJacket.html">
+                        <div class="catalogDiv">
+                            <figure>
+                                <img class="catalogImg" src="./img/bomber/bomberJacket.png" alt="Bomber Jacket">
+                                <figcaption>Bomber Jackets</figcaption>
+                            </figure>
+                        </div>
+                    </a>
+                    <a href="./denimJacket.html">
+                        <div class="catalogDiv">
+                            <figure>
+                                <img class="catalogImg" src="./img/denim/denimJacket.png" alt="Denim Jacket">
+                                <figcaption>Denim Jackets</figcaption>
+                            </figure>
+                        </div>
+                    </a>
+                    <a href="./waxJacket.html">
+                        <div class="catalogDiv">
+                            <figure>
+                                <img class="catalogImg" src="./img/wax/waxJacket.png" alt="Wax Jacket">
+                                <figcaption>Wax Jackets</figcaption>
+                            </figure>
+                        </div>
+                    </a>
                 </section>
             </div>
         </main>
 
+        <!--  Footer Will Be Added By JS -->
         <footer id="site-footer"></footer>
     </body>
 </html>
