@@ -91,9 +91,20 @@ footer{
     font-size: 1.5rem;
     padding: 1.43rem;
 }
-.contactFlex{
+
+.catalogDiv{
+    background-color: rgba(105, 105, 105, 0.5);
+    padding: 2.5rem;
+    border-radius: 2rem 1rem 2rem 1rem;
+}
+.catalogImg{
+    width: 200px;
+    height: auto;
+}
+
+.displayFlex{
     display: flex;
     justify-content: space-around;
-    margin: 3rem;
+    margin: 3rem auto;
     font-size: 1.5rem;
 }
