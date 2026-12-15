@@ -1,4 +1,4 @@
-const siteName = "Jackets Galore";
+const siteName = "Rustic and Rooted";
 const navLinks = [
     {label: "Products", href: "products.html", page: "products"},
     {label: "About", href: "about.html", page: "about"},
