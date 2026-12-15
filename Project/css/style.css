@@ -85,3 +85,15 @@ footer{
     font-size: 1.5rem;
     padding: 0.47rem;
 }
+
+.company-contact{
+    text-align: center;
+    font-size: 1.5rem;
+    padding: 1.43rem;
+}
+.contactFlex{
+    display: flex;
+    justify-content: space-around;
+    margin: 3rem;
+    font-size: 1.5rem;
+}
