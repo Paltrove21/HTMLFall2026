@@ -1,8 +1,10 @@
+/* Removes All Base Padding And Margin */
 *{
     padding: 0;
     margin: 0;
 }
 
+/* Universal Formatting Across All Files */
 header{
     display: flex;
     justify-content: space-between;
@@ -22,7 +24,6 @@ a{
     color: #0e0e0e;
     font-size: 2rem;
 }
-
 section{
     background-color: rgba(211, 211, 211, .7);
     max-width: 80%;
@@ -42,15 +43,12 @@ img{
     max-width: 500px;
     border-radius: 1.5rem 0.5rem 1.5rem 0.5rem;
 }
-
 footer{
     text-align: center;
     background-color: dimgray;
     padding: 1.5rem;
     align-items: center;
 }
-
-
 #homeBackground{
     background-image: url(../img/background.jpg);
     background-position: center;
@@ -63,10 +61,7 @@ footer{
   padding: 2rem 0 2rem 0;
 }
 
-.company-description{
-    text-align: center;
-    font-size: 2rem;
-}
+/* Index.html Formatting */
 .info-img{
     display: flex;
     gap: 20px;
@@ -80,18 +75,21 @@ footer{
     font-size: 1.5rem;
 }
 
+/* About.html Formatting */
 .company-about{
     text-align: center;
     font-size: 1.5rem;
     padding: 0.47rem;
 }
 
+/* Contact.html Formatting */
 .company-contact{
     text-align: center;
     font-size: 1.5rem;
     padding: 1.43rem;
 }
 
+/* Products.html Formatting */
 .catalogDiv{
     background-color: rgba(105, 105, 105, 0.5);
     padding: 2.5rem;
@@ -102,13 +100,13 @@ footer{
     height: auto;
 }
 
+/* Formatting For All Product Related Items */
 .displayFlex{
     display: flex;
     justify-content: space-around;
     margin: 3rem auto;
     font-size: 1.5rem;
 }
-
 .shrink{
     font-size: 1rem;
 }
