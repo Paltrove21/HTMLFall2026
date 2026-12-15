@@ -1,8 +1,12 @@
+*{
+    padding: 0;
+    margin: 0;
+}
 header{
     display: flex;
     justify-content: space-between;
-    padding: 1rem 5rem 1rem 5rem;
-    background-color: aliceblue;
+    padding: 2rem 5rem 2rem 5rem;
+    background-color: dimgray;
     align-items: center;
 }
 nav menu{
@@ -18,21 +22,49 @@ a{
     font-size: 2rem;
 }
 
+section{
+    background-color: rgba(211, 211, 211, .7);
+    max-width: 80%;
+    margin: 0 auto;
+    padding: 1.5rem;
+    border-radius: 2rem 1rem 2rem 1rem;
+}
+h1{
+    text-align: center;
+    font-size: 5rem;
+}
 h2{
     text-align: center;
     font-size: 3rem;
 }
 img{
     max-width: 500px;
+    border-radius: 1.5rem 0.5rem 1.5rem 0.5rem;
 }
 
 footer{
     text-align: center;
-    background-color: aliceblue;
-    padding: 0.5rem;
+    background-color: dimgray;
+    padding: 1.5rem;
     align-items: center;
 }
 
+#homeBackground{
+    background-image: url(../img/background.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#mask{
+  
+  background-color: rgba(0, 0, 0, .5);
+  padding: 2rem 0 2rem 0;
+}
+
+.company-description{
+    text-align: center;
+    font-size: 2rem;
+}
 .info-img{
     display: flex;
     gap: 20px;
